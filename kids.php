@@ -244,7 +244,7 @@ $sections = [
         </section>
 
         <footer class="foot">
-            <p>Made with <span class="foot__heart">❤️</span> for awesome kids</p>
+            <p>Website made with <span class="foot__heart">❤️</span> by Ritesh · Instagram: <a href="https://www.instagram.com/_ritesh_rajp00t_/" target="_blank" rel="noopener noreferrer">@_ritesh_rajp00t_</a></p>
         </footer>
 
     </main>
