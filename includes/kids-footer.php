@@ -5,6 +5,9 @@ $extraJs = $extraJs ?? [];
     </main>
 
     <footer class="foot">
+        <span class="foot__profile-frame">
+            <img class="foot__profile" src="assets/ritesh-profile.png" alt="Ritesh" />
+        </span>
         <p>Website made with <span class="foot__heart">❤️</span> by Ritesh · Instagram: <a href="https://www.instagram.com/_ritesh_rajp00t_/" target="_blank" rel="noopener noreferrer">@_ritesh_rajp00t_</a></p>
     </footer>
 

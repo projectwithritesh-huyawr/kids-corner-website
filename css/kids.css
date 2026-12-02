@@ -628,6 +628,29 @@ body.is-ready .content {
     color: var(--ink-soft);
 }
 
+.foot__profile-frame {
+    position: relative;
+    display: block;
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    margin: 0 auto 12px;
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    background: var(--white);
+    box-shadow: 0 6px 18px rgba(43, 43, 94, 0.2);
+}
+
+.foot__profile {
+    position: absolute;
+    top: -6px;
+    left: -30px;
+    width: 170px;
+    height: 170px;
+    max-width: none;
+    object-fit: cover;
+}
+
 .foot a {
     color: var(--purple);
     text-decoration: none;
